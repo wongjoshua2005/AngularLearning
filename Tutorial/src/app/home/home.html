@@ -1,0 +1,11 @@
+<p>home works!</p>
+<app-greeting [message]="homeMessage()" />
+
+<app-counter />
+
+<!-- Checks any type of keys pressed -->
+<!-- <input type="text" (keyup)="keyUpHandler()"> -->
+
+<!-- Checks what specific type of key pressed! -->
+<input placeholder="Type Something!" type="text" (keyup)="keyUpHandler($event)" />
+
